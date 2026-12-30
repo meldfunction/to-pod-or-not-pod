@@ -3,7 +3,7 @@
 
 **Runtime:** 31 minutes  
 **Rabbit Hole:** Discovery & Signals (2 of 3)  
-**Recorded:** Late 2024, coffee bars in Richmond, VA
+**Recorded:** Late 2024, coffee bars in Washington, DC
 
 ---
 
@@ -417,7 +417,7 @@ Alex, Jordan, and Elder
 **Narration:** [Host name]  
 **Production:** The Present of Work  
 **Music:** [Composer/Source]  
-**Audio:** Recorded at coffee bars in Richmond, VA
+**Audio:** Recorded at coffee bars in Washington, DC
 
 **This episode synthesizes:**
 - Amish technology evaluation research (Kraybill, Wetmore)

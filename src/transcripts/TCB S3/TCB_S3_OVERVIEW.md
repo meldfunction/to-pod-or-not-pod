@@ -154,4 +154,4 @@ If you're building something in this space, we want to hear from you: podcast@th
 
 The conversations are real. The patterns are ancient. The application is urgent.
 
-*Recorded at coffee bars across Richmond, VA and online spaces, late 2024.*
+*Recorded at coffee bars across Washington, DC and online spaces, late 2024.*

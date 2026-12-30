@@ -2,7 +2,7 @@
 ## Transcript - Rabbit Hole Three: Collective Resilience (3 of 3)
 
 **Runtime:** 34 minutes  
-**Recorded:** Late 2024, coffee bars in Richmond, VA
+**Recorded:** Late 2024, coffee bars in Washington, DC
 
 ---
 
@@ -563,7 +563,7 @@ The walmart greeter vs youtube dad fork isn't about intelligence or imagination.
 
 **Original Conversations:**
 - Anonymous participants (late 2024)
-- Coffee bar observations (Richmond, VA)
+- Coffee bar observations (Washington, DC)
 
 ---
 

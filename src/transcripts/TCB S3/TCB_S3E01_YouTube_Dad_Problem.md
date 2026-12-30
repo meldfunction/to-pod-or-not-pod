@@ -3,7 +3,7 @@
 
 **Runtime:** 27 minutes  
 **Rabbit Hole:** Discovery & Signals (1 of 3)  
-**Recorded:** Late 2024, coffee bars in Richmond, VA
+**Recorded:** Late 2024, coffee bars in Washington, DC
 
 ---
 
@@ -386,7 +386,7 @@ Karpathy, Maya, and Jordan
 **Narration:** [Host name]  
 **Production:** The Present of Work  
 **Music:** [Composer/Source]  
-**Audio:** Recorded at coffee bars in Richmond, VA
+**Audio:** Recorded at coffee bars in Washington, DC
 
 **This episode synthesizes:**
 - Original overheard conversations (anonymized)

@@ -3,7 +3,7 @@
 
 **Runtime:** 29 minutes  
 **Rabbit Hole:** Discovery & Signals (3 of 3)  
-**Recorded:** Late 2024, coffee bars in Richmond, VA
+**Recorded:** Late 2024, coffee bars in Washington, DC
 
 ---
 
@@ -451,7 +451,7 @@ Karpathy, Jordan, Sage, and Morgan
 **Narration:** [Host name]  
 **Production:** The Present of Work  
 **Music:** [Composer/Source]  
-**Audio:** Recorded at coffee bars in Richmond, VA
+**Audio:** Recorded at coffee bars in Washington, DC
 
 **This episode synthesizes:**
 - Default Mode Network (DMN) neuroscience research

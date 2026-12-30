@@ -2,7 +2,7 @@
 ## Transcript - Rabbit Hole Three: Collective Resilience (2 of 3)
 
 **Runtime:** 36 minutes  
-**Recorded:** Late 2024, coffee bars in Richmond, VA
+**Recorded:** Late 2024, coffee bars in Washington, DC
 
 ---
 
